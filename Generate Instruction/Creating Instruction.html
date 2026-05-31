@@ -1,0 +1,246 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="Creating Instruction.css">
+        <script type="text/javascript" src="Creating Instruction.js"></script>
+        <script type="text/javascript">
+//             window.onload = Init();
+        </script>
+    </head>
+    <body style="position:relative;">
+        <div  style="display:flex; flex-flow:column nowrap; gap:10px; justify-content: center; align-items: center;">
+            <br>
+            <div class="flex flex-center wrap gap">
+                <div class="flex gap">
+                    <p>Opcodes</p>
+                    <input id="Opcodes" type="text">
+                </div>
+                <div class="flex gap">
+                    <p>Instruction String</p>
+                    <input id="stringRep" type="text">
+                </div>
+                <div class="flex gap">
+                    <p>Encoding</p>
+                    <input onclick="ShowEncodingTable()" id="Encoding" type="number">
+                </div>
+            </div>
+            <br>
+            <div class="flex gap">
+                <input style="width:20px;height:20px" id="DigitReq" type="checkbox"><p>Digit Required</p>
+            </div>
+            <div class="flex gap">
+                <p>Digit</p>
+                <input id="Digit" max="7" min="0" type="number">
+            </div>
+            <br>
+            <div>
+                <div onmouseleave="ClearToolTip()" onmouseenter="PrefixToolTip(event, 0)" class="flex gap">
+                    <input style="width:20px;height:20px"  id="ALWLOCK" type="checkbox"><p>Allow LOCK</p>
+                </div>
+                <div onmouseleave="ClearToolTip()" onmouseenter="PrefixToolTip(event, 1)" class="flex  gap">
+                    <input style="width:20px;height:20px"  id="ALWREP" type="checkbox"><p>Allow REP/REPNE</p>
+                </div>
+                <div onmouseleave="ClearToolTip()" onmouseenter="PrefixToolTip(event, 2)" class="flex  gap">
+                    <input style="width:20px;height:20px"  id="ALWBND" type="checkbox"><p>Allow BND</p>
+                </div>
+                <div onmouseleave="ClearToolTip()" onmouseenter="PrefixToolTip(event, 3)" class="flex  gap">
+                    <input style="width:20px;height:20px"  id="ALWBR" type="checkbox"><p>Allow BRANCH HINT</p>
+                </div>
+            </div>
+            <br>
+            <div class="flex gap">
+                <div>
+                    <div class="flex gap">
+                        <input style="width:20px;height:20px"  id="66BAN" type="checkbox"><p>66 BAN</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="F2BAN" type="checkbox"><p>F2 BAN</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="F3BAN" type="checkbox"><p>F3 BAN</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="66MAN" type="checkbox"><p>66 MANDATORY</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="F2MAN" type="checkbox"><p>F2 MANDATORY</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px" id="F3MAN" type="checkbox"><p>F3 MANDATORY</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="0FESC" type="checkbox"><p>0F ESCAPE</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="0F38ESC" type="checkbox"><p>0F 38 ESCAPE</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px" id="0F3AESC" type="checkbox"><p>0F 3A ESCAPE</p>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <div class="flex flex-center">
+                <p><u>Register/Encodings Allowed:</u></p>
+            </div>
+            <br>
+            <div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="RMMEM" type="checkbox"><p>R/M Memory Only</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px" id="RMREG" type="checkbox"><p>R/M Register Only</p>
+                    </div>
+                </div>
+            <br>
+            <div class="flex gap">
+                <div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="16ALW_x16" type="checkbox"><p>16 bit encoding allowed in x16</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="32ALW_x16" type="checkbox"><p>32 bit encoding allowed in x16</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="16ALW_x86" type="checkbox"><p>16 bit encoding allowed in x86</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="32ALW_x86" type="checkbox"><p>32 bit encoding allowed in x86</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px" id="64ALW_x86" type="checkbox"><p>64 bit encoding allowed in x86</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="16ALW" type="checkbox"><p>16 bit encoding allowed in x64</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px"  id="32ALW" type="checkbox"><p>32 bit encoding allowed in x64</p>
+                    </div>
+                    <div class="flex  gap">
+                        <input style="width:20px;height:20px" id="64ALW" type="checkbox"><p>64 bit encoding allowed in x64</p>
+                    </div>
+                </div>
+            </div>
+            <br>
+            <div class="flex  gap">
+                <input style="width:20px;height:20px" id="OpcodeRegister" type="checkbox"><p>Opcode Register</p>
+            </div>
+            <br>
+            <div class="flex gap">
+                <div class="flex gap">
+                    <p>16bit Initial Mode</p>
+                    <select id="Init16" selected=" ">
+                        <option value=" "></option>
+                        <option value="0">8bit</option>
+                        <option value="1">16bit</option>
+                        <option value="2">32bit</option>
+                    </select>
+                </div>
+                <div class="flex gap">
+                    <p>32bit Initial Mode</p>
+                    <select id="Init32" selected=" ">
+                        <option value=" "></option>
+                        <option value="0">8bit</option>
+                        <option value="1">16bit</option>
+                        <option value="2">32bit</option>
+                        <option value="3">64bit</option>
+                    </select>
+                </div>
+                <div class="flex gap">
+                    <p>64bit Initial Mode</p>
+                    <select id="Init64" selected=" ">
+                        <option value=" "></option>
+                        <option value="0">8bit</option>
+                        <option value="1">16bit</option>
+                        <option value="2">32bit</option>
+                        <option value="3">64bit</option>
+                    </select>
+                </div>
+            </div>
+            <br>
+            <div class="flex flex-center">
+                <p><u>VEX / EVEX / REX:</u></p>
+            </div>
+            <br>
+            <div class="flex gap">
+                <div>
+                        <div class="flex gap">
+                            <input style="width:20px;height:20px"  id="VEXW" type="checkbox"><p>Extended W</p>
+                        </div>
+                        <div class="flex  gap">
+                            <input style="width:20px;height:20px"  id="VEXIGNW" type="checkbox"><p>Ignore W</p>
+                        </div>
+                </div>
+                <div>
+                        <div class="flex gap">
+                            <input style="width:20px;height:20px"  id="EXTL" type="checkbox"><p>Extended L</p>
+                        </div>
+                        <div class="flex  gap">
+                            <input style="width:20px;height:20px"  id="EXTLP" type="checkbox"><p>Extended L Prime</p>
+                        </div>
+                        <div class="flex  gap">
+                            <input style="width:20px;height:20px"  id="IGNLs" type="checkbox"><p>Ignore Extended L/L Prime</p>
+                        </div>
+                </div>
+                <div>
+                        <div class="flex gap">
+                            <input style="width:20px;height:20px"  id="ZeroMerg" type="checkbox"><p>Zeroing / Merging (z)</p>
+                        </div>
+                        <div class="flex  gap">
+                            <input style="width:20px;height:20px"  id="ZeroMergReq" type="checkbox"><p>Required (z)</p>
+                        </div>
+                </div>
+                <div>
+                        <div class="flex gap">
+                            <input style="width:20px;height:20px"  id="Broad" type="checkbox"><p>Broadcast (b)</p>
+                        </div>
+                        <div class="flex  gap">
+                            <input style="width:20px;height:20px"  id="BroadReq" type="checkbox"><p>Required (b)</p>
+                        </div>
+                </div>
+            </div>
+            <br>
+            <div class="flex  gap">
+                <input style="width:20px;height:20px"  id="OpmaskReq" type="checkbox"><p>Opmask Required ({k0 - k7})</p>
+            </div>
+            <div class="flex gap">
+                    <p>Opmask</p>
+                    <input id="Opmask" type="text">
+            </div>
+            <br>
+            <div class="flex gap">
+                <button style="width:150px;height:30px;" onclick="CalculateInstruction()">Generate</button>
+                <button style="width:150px;height:30px;" onclick="ClearInstruction()">Clear</button>
+                <button style="width:150px;height:30px" onclick="ReadData()">Read</button>
+            </div>
+            <textarea style="width:100%;height:250px;text-align:center" id="outputA"></textarea>
+        </div>
+        <div id="EncodingTable" style="display:none;position:fixed;left:0px;top:0px;width:100%;height:100%;background-color:white;overflow:auto;">
+            <div class="full-width" style="height:50px;border-bottom:1px solid black;"><div onclick="HideEncodingTable()" class="flex flex-center" style="cursor:pointer;user-select:none;width:50px;height:50px;float:right;">X</div></div>
+            <table class="full-width">
+                <thead class="flex full-width">
+                    <tr class="flex full-width flex-center" style="border-bottom:1px solid black;height:30px;">
+                        <th class="flexible-max">Number</th>
+                        <th class="flexible-max">Data</th>
+                        <th class="flexible-max">Inputs</th>
+                    </tr>
+                </thead>
+                <tbody class="column full-width" >
+                    <tr id="TableRowTemplate" style="display: none;border-bottom:1px solid black;cursor:pointer; min-height:30px;" class="table-row">
+                        <td class="flex flex-center flexible-max">0</td>
+                        <td class="flex flexible-max row-y-center">none</td>
+                        <td class="flex flex-center flexible-max">none</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>
+

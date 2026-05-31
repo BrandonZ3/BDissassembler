@@ -1,0 +1,386 @@
+AAA
+AAD
+AAM
+AAS
+ADC
+ADD
+ADDPD                                   SSE2
+ADDPS                                   SSE
+ADDSD                                   SSE2
+ADDSS                                   SSE
+ADDSUBPD                                SSE3
+ADDSUBPS                                SSE3
+AND
+ANDPD                                   SSE2
+ANDPS                                   SSE
+ANDNPD                                  SSE2
+ANDNPS                                  SSE
+ARPL   
+BLENDPD                                 SSE4_1
+BLENDPS                                 SSE4_1
+BLENDVPD                                SSE4_1
+BLENDVPS                                SSE4_1
+BOUND
+BSF
+BSR
+BSWAP
+BT
+BTC
+BTR
+BTS
+CALL
+CBW/CWDE/CDQE
+CLC
+CLD
+CLFLUSH
+CLFLUSHOPT
+CLI
+CLTS
+CMC
+CMOVcc
+CMP
+CMPPD                                   SSE2
+CMPPS                                   SSE
+CMPS/CMPSB/CMPSW/CMPSD/CMPSQ
+CMPSD                                   SSE2
+CMPSS                                   SSE
+CMPXCHG                                 
+CMPXCHG8B/CMPXCHG16B
+COMISD                                  SSE2
+COMISS                                  SSE
+CPUID      
+CRC32
+CVTDQ2PD                                SSE2
+CVTDQ2PS                                SSE2
+CVTPD2DQ                                SSE2
+CVTPD2PI                                SSE2
+CVTPD2PS                                SSE2
+CVTPI2PD                                SSE???
+CVTPI2PS                                SSE???
+CVTPS2DQ                                SSE2
+CVTPS2PD                                SSE2
+CVTPS2PI                                SSE???
+CVTSD2SI                                SSE2
+CVTSD2SS                                SSE2
+CVTSI2SD                                SSE2
+CVTSI2SS                                SSE
+CVTSS2SD                                SSE2
+CVTSS2SI                                SSE
+CVTTPD2DQ                               SSE2
+CVTTPD2PI                               SSE???
+CVTTPS2DQ                               SSE2
+CVTTPS2PI                               SSE???
+CVTTSD2SI                               SSE2
+CVTTSS2SI                               SSE
+CWD/CDQ/CQO
+DAA
+DAS
+DEC
+DIV
+DIVPD                                   SSE2
+DIVPS                                   SSE
+DIVSD                                   SSE2
+DIVSS                                   SSE
+DPPD                                    SSE4_1
+DPPS                                    SSE4_1
+EMMS   
+ENTER  
+EXTRACTPS                               SSE4_1
+F2XM1
+FABS
+FADD/FADDP/FIADD
+FBLD
+FBSTP
+FCHS
+FCLEX/FNCLEX
+FCMOVcc
+FCOM/FCOMP/FCOMPP
+FCOMI/FCOMIP/FUCOMI/FUCOMIP
+FCOS
+FDECSTP
+FDIV/FDIVP/FIDIV
+FDIVR/FDIVRP/FIDIVR
+FFREE
+FICOM/FICOMP
+FILD
+FINCSTP
+FINIT/FNINIT
+FIST/FISTP
+FISTTP
+FLD
+FLD1/FLDL2T/FLDL2E/FLDPI/FLDLG2/FLDLN2/FLDZ
+FLDCW
+FLDENV
+FMUL/FMULP/FIMUL
+FNOP
+FPATAN
+FPREM
+FPREM1
+FPTAN
+FRNDINT
+FRSTOR
+FSAVE/FNSAVE
+FSCALE
+FSIN
+FSINCOS
+FSQRT
+FST/FSTP
+FSTCW/FNSTCW
+FSTENV/FNSTENV
+FSTSW/FNSTSW
+FSUB/FSUBP/FISUB
+FSUBR/FSUBRP/FISUBR
+FTST
+FUCOM/FUCOMP/FUCOMPP
+FXAM
+FXCH
+FXRSTOR
+FXSAVE
+FXTRACT
+FYL2X
+FYL2XP1
+HADDPD                                  SSE3
+HADDPS                                  SSE3
+HLT
+HSUBPD                                  SSE3
+HSUBPS                                  SSE3
+IDIV
+IMUL
+IN
+INC
+INS/INSB/INSW/INSD
+INSERTPS                                SSE4_1
+INT n/INTO/INT3/INT1
+INVD
+INVLPG
+IRET/IRETD/IRETQ
+Jcc
+JMP
+LAHF
+LAR
+LDDQU                                   SSE3
+LDMXCSR                                 SSE
+LDS/LES/LFS/LGS/LSS
+LEA
+LEAVE
+LFENCE                                  SSE2
+LGDT/LIDT
+LLDT
+LMSW
+LOCK
+LODS/LODSB/LODSW/LODSD/LODSQ
+LOOP/LOOPcc
+LSL
+LTR
+MASKMOVDQU                              SSE2
+MASKMOVQ
+MAXPD                                   SSE2
+MAXPS                                   SSE
+MAXSD                                   SSE2
+MAXSS                                   SSE
+MFENCE                                  SSE2
+MINPD                                   SSE2
+MINPS                                   SSE
+MINSD                                   SSE2
+MINSS                                   SSE
+MONITOR
+MOV
+MOV (Control)
+MOV (Debug)
+MOVAPD                                  SSE2
+MOVAPS                                  SSE
+MOVD/MOVQ                               MMX/SSE2
+MOVDDUP                                 SSE3
+MOVDQA,VMOVDQA32/64                     SSE2
+MOVDQU,VMOVDQU8/16/32/64                SSE2
+MOVDQ2Q                                 SSE???
+MOVHLPS                                 SSE
+MOVHPD                                  SSE2
+MOVHPS                                  SSE
+MOVLHPS                                 SSE
+MOVLPD                                  SSE2
+MOVLPS                                  SSE
+MOVMSKPD                                SSE2
+MOVMSKPS                                SSE
+MOVNTDQA                                SSE4_1
+MOVNTDQ                                 SSE2
+MOVNTI                                  SSE2
+MOVNTPD                                 SSE2
+MOVNTPS                                 SSE
+MOVNTQ                                  
+MOVQ                                    MMX/SSE2
+MOVQ2DQ                                 SSE2
+MOVS/MOVSB/MOVSW/MOVSD/MOVSQ
+MOVSD                                   SSE2
+MOVSHDUP                                SSE3
+MOVSLDUP                                SSE3
+MOVSS                                   SSE
+MOVSX/MOVSXD
+MOVUPD                                  SSE2
+MOVUPS                                  SSE
+MOVZX
+MPSADBW                                 SSE4_1
+MUL
+MULPD                                   SSE2
+MULPS                                   SSE
+MULSD                                   SSE2
+MULSS                                   SSE
+MWAIT
+NEG
+NOP
+NOT
+OR
+ORPD                                    SSE2
+ORPS                                    SSE
+OUT
+OUTS/OUTSB/OUTSW/OUTSD
+PABSB/PABSW/PABSD/PABSQ                 SSSE3
+PACKSSWB/PACKSSDW                       MMX/SSE2
+PACKUSDW                                SSE4_1
+PACKUSWB                                MMX/SSE2
+PADDB/PADDW/PADDD/PADDQ                 MMX/SSE2
+PADDSB/PADDSW                           MMX/SSE2
+PADDUSB/PADDUSW                         MMX/SSE2
+PALIGNR                                 SSSE3
+PAND                                    MMX/SSE2
+PANDN                                   MMX/SSE2
+PAUSE
+PAVGB/PAVGW                             SSE/SSE2
+PBLENDVB                                SSE4_1
+PBLENDW                                 SSE4_1
+PCMPEQB/PCMPEQW/PCMPEQD                 MMX/SSE2
+PCMPEQQ                                 SSE4_1
+PCMPESTRI                               SSE4_2
+PCMPESTRM                               SSE4_2
+PCMPGTB/PCMPGTW/PCMPGTD                 MMX/SSE2
+PCMPGTQ                                 SSE4_2
+PCMPISTRI                               SSE4_2
+PCMPISTRM                               SSE4_2
+PEXTRB/PEXTRD/PEXTRQ                    SSE4_1
+PEXTRW                                  SSE/SSE2/SSE4_1
+PHADDW/PHADDD                           SSSE3
+PHADDSW                                 SSSE3
+PHMINPOSUW                              SSE4_1
+PHSUBW/PHSUBD                           SSSE3
+PHSUBSW                                 SSSE3
+PINSRB/PINSRD/PINSRQ                    SSE4_1
+PINSRW                                  SSE/SSE2
+PMADDUBSW                               SSSE3
+PMADDWD                                 MMX/SSE2
+PMAXSB/PMAXSW/PMAXSD/PMAXSQ             SSE/SSE2/SSE4_1
+PMAXUB/PMAXUW                           SSE/SSE2/SSE4_1
+PMAXUD/PMAXUQ                           SSE4_1
+PMINSB/PMINSW                           SSE/SSE2/SSE4_1
+PMINSD/PMINSQ                           SSE4_1
+PMINUB/PMINUW                           SSE/SSE2/SSE4_1
+PMINUD/PMINUQ                           SSE4_1
+PMOVMSKB                                SSE/SSE2
+PMOVSX                                  SSE4_1
+PMOVZX                                  SSE4_1
+PMULDQ                                  SSE4_1
+PMULHRSW                                SSSE3
+PMULHUW                                 SSE/SSE2
+PMULHW                                  MMX/SSE2
+PMULLD/PMULLQ                           SSE4_1
+PMULLW                                  MMX/SSE2
+PMULUDQ                                 SSE2
+POP
+POPA/POPAD
+POPCNT
+POPF/POPFD/POPFQ
+POR                                         MMX/SSE2
+PREFETCHh
+PREFETCHW                                   PREFETCHW
+PSADBW                                      SSE/SSE2
+PSHUFB                                      SSSE3
+PSHUFD                                      SSE2
+PSHUFHW                                     SSE2
+PSHUFLW                                     SSE2
+PSHUFW
+PSIGNB/PSIGNW/PSIGND                        SSSE3
+PSLLDQ                                      SSE2
+PSLLW/PSLLD/PSLLQ                           MMX/SSE2
+PSRAW/PSRAD/PSRAQ                           MMX/SSE2
+PSRLDQ                                      SSE2
+PSRLW/PSRLD/PSRLQ                           MMX/SSE2
+PSUBB/PSUBW/PSUBD                           MMX/SSE2
+PSUBQ                                       SSE2
+PSUBSB/PSUBSW                               MMX/SSE2
+PSUBUSB/PSUBUSW                             MMX/SSE2
+PTEST                                       SSE4_1
+PTWRITE                                     ???
+PUNPCKHBW/PUNPCKHWD/PUNPCKHDQ/PUNPCKHQDQ    MMX/SSE2
+PUNPCKLBW/PUNPCKLWD/PUNPCKLDQ/PUNPCKLQDQ    MMX/SSE2
+PUSH
+PUSHA/PUSHAD
+PUSHF/PUSHFD/PUSHFQ
+PXOR                                        MMX/SSE2
+RCL/RCR/ROL/ROR
+RCPPS                                       SSE
+RCPSS                                       SSE
+RDMSR
+RDPMC
+RDTSC                                       
+RDTSCP
+REP/REPE/REPZ/REPNE/REPNZ
+RET
+ROUNDPD                                     SSE4_1
+ROUNDPS                                     SSE4_1
+ROUNDSD                                     SSE4_1
+ROUNDSS                                     SSE4_1
+RSM
+RSQRTPS                                     SSE
+RSQRTSS                                     SSE
+SAHF
+SAL/SAR/SHL/SHR
+SBB
+SCAS/SCASB/SCASW/SCASD
+SETcc
+SFENCE
+SGDT
+SHLD
+SHRD
+SHUFPD                                      SSE2
+SHUFPS                                      SSE
+SIDT
+SLDT
+SMSW
+SQRTPD                                      SSE2
+SQRTPS                                      SSE
+SQRTSD                                      SSE2
+SQRTSS                                      SSE
+STC
+STD
+STI
+STMXCSR                                     SSE
+STOS/STOSB/STOSW/STOSD/STOSQ
+STR
+SUB
+SUBPD                                       SSE2
+SUBPS                                       SSE
+SUBSD                                       SSE2
+SUBSS                                       SSE
+SWAPGS
+SYSCALL
+SYSENTER
+SYSEXIT
+SYSRET
+TEST
+UCOMISD                                     SSE2
+UCOMISS                                     SSE
+UD
+UNPCKHPD                                    SSE2
+UNPCKHPS                                    SSE
+UNPCKLPD                                    SSE2
+UNPCKLPS                                    SSE
+WAIT/FWAIT
+WBINVD
+WRMSR
+XADD
+XCHG
+XGETBV
+XLAT/XLATB
+XOR
+XORPD                                       SSE2
+XORPS                                       SSE
+XSETBV

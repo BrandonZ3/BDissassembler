@@ -1,0 +1,53 @@
+xmm1,       m64                                                 REG     RM
+xmm1,       m32                                                 REG     RM                                                     
+xmm1,       m128                                                REG     RM
+xmm,        mm                                                  REG     RM
+xmm1,       mem                                                 REG     RM                  DOUBLE QUADWORD
+xmm1,       xmm2                                                REG     RM
+xmm1,       xmm2/m128                                           REG     RM
+m128,       xmm1                                                RM      REG
+xmm2/m128,  xmm1                                                RM      REG
+xmm1,       xmm2/m64                                            REG     RM
+xmm1/M64,   xmm2                                                RM      REG
+xmm1,       xmm2/m32                                            REG     RM
+xmm1,       xmm2/m16                                            REG     RM
+xmm1,       xmm2/m128,      imm8                                REG     RM      IMM8
+xmm1,       xmm2/m128,      <XMM0>                              REG     RM      XMM0
+xmm1,       xmm2/m64,       imm8                                REG     RM      IMM8
+xmm1,       xmm2/m32,       imm8                                REG     RM      IMM8
+xmm,        mm/m64                      *exists                 REG     RM              
+xmm1,       REG32/M8,       imm8                                REG     RM      IMM8
+xmm1,       REG32/M16,      imm8                                REG     RM      IMM8
+xmm1,       R/M(32/64),     imm8                                REG     RM      IMM8
+xmm1,       R/M(32/64)                                          REG     RM
+xmm,        R/M(32/64)                                          REG     RM
+xmm1,       imm8                                                RM      IMM8
+
+mm,         xmm/m128                                            REG     RM
+mm,         xmm/m64                                             REG     RM
+mm,         xmm                                                 REG     RM
+mm,         R/M(32/64)                  *listed                 REG     RM
+mm,         mm/m64                      *listed                 REG     RM
+mm/m64,     mm                          *listed                 RM      REG
+mm,         mm/m32                      *listed                 REG     RM
+mm1,        mm2/m64,        imm8        *exists                 REG     RM      IMM8
+mm,         REG32/M16,      imm8                                REG     RM      IMM8
+mm,         imm8                        *listed                 RM      IMM8
+
+REG,        mm,             imm8                                REG     RM      IMM8
+REG,        xmm,            imm8                                REG     RM      IMM8
+REG,        mm                                                  REG     RM
+REG,        xmm                                                 REG     RM
+R/M(32),    xmm1, imm8                                          RM      REG     IMM8
+REG(32/64), xmm1/m64                                            REG     RM
+REG(32/64), xmm1/m32                                            REG     RM
+R/M(32/64), mm                          *listed                 RM      REG
+R/M(32/64), xmm                                                 RM      REG
+R/M8,       xmm2,           imm8                                RM      REG     IMM8
+R/M(16),    xmm,            imm8                                RM      REG     IMM8
+R/M(32/64), xmm2,           imm8                                RM      REG     IMM8
+M(32/64),   REG(32/64)                                          RM      REG
+
+R/M(32/64)                              *exists
+M32                                     *exists
+m32                                     *exists

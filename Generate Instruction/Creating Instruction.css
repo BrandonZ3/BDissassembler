@@ -1,0 +1,95 @@
+*
+{
+    margin:0px;
+    padding:0px;
+}
+
+.flex
+{
+    display:flex;
+    flex-direction:row;
+}
+
+.flex-center
+{
+    justify-content:center;
+    align-items:center;
+}
+
+.row
+{
+    display:flex;
+    flex-direction:row;
+}
+
+.flexible
+{
+    flex: 1 1 auto;
+}
+
+.flexible-max
+{
+    flex: 1 1 100%;
+}
+
+.not-flexible
+{
+    flex: 0 0 auto;
+}
+
+.row-x-center
+{
+    justify-content:center;
+}
+
+.row-y-center
+{
+    align-items:center;
+}
+
+.column-y-center
+{
+    justify-content:center;
+}
+
+.column-x-center
+{
+    align-items:center;
+}
+
+.column
+{
+    display:flex;
+    flex-direction:column;
+}
+
+.wrap
+{
+    flex-wrap:wrap;
+}
+
+.nowrap
+{
+    flex-wrap: nowrap;
+}
+
+.gap
+{
+    gap:10px;
+}
+
+.full-width
+{
+    width:100%;
+}
+
+.full-height
+{
+    height:100%;
+}
+
+.table-row:hover
+{
+    color:white;
+    background-color:#C0A0A0;
+}
